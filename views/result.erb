@@ -1,0 +1,30 @@
+<section class="panel">
+  <h2>Result</h2>
+
+  <% if @response %>
+    <% if @image_urls && @image_urls.any? %>
+      <div class="images">
+        <% @image_urls.each do |url| %>
+          <figure>
+            <img src="<%= url %>" alt="Generated image" />
+            <figcaption><a href="<%= url %>" target="_blank" rel="noopener">Open</a></figcaption>
+          </figure>
+        <% end %>
+      </div>
+    <% end %>
+
+    <h3>Raw Response</h3>
+    <pre><%= JSON.pretty_generate(@response) rescue @response.to_s %></pre>
+
+    <% if @response.is_a?(Hash) && @response["status"] == "processing" && @response["request_id"] %>
+      <form action="/fetch" method="get" class="inline">
+        <input type="hidden" name="request_id" value="<%= @response["request_id"] %>" />
+        <button type="submit">Fetch queued image</button>
+      </form>
+    <% end %>
+  <% else %>
+    <p>No response.</p>
+  <% end %>
+
+  <p><a href="/">Back</a></p>
+</section>
