@@ -1,0 +1,56 @@
+<section class="panel">
+  <h2>Generate Image</h2>
+  <form action="/generate" method="post">
+    <div class="field">
+      <label for="prompt">Prompt</label>
+      <textarea id="prompt" name="prompt" rows="3" required placeholder="A beautiful sunset over the ocean"></textarea>
+    </div>
+
+    <div class="field">
+      <label for="model_id">Model ID</label>
+      <input id="model_id" name="model_id" type="text" value="realistic-vision-v51" required />
+    </div>
+
+    <details>
+      <summary>Advanced options</summary>
+      <div class="grid">
+        <div class="field">
+          <label for="width">Width</label>
+          <input id="width" name="width" type="number" min="64" step="1" placeholder="768" />
+        </div>
+        <div class="field">
+          <label for="height">Height</label>
+          <input id="height" name="height" type="number" min="64" step="1" placeholder="768" />
+        </div>
+        <div class="field">
+          <label for="samples">Samples</label>
+          <input id="samples" name="samples" type="number" min="1" step="1" placeholder="1" />
+        </div>
+        <div class="field">
+          <label for="num_inference_steps">Steps</label>
+          <input id="num_inference_steps" name="num_inference_steps" type="number" min="1" step="1" placeholder="31" />
+        </div>
+        <div class="field">
+          <label for="guidance_scale">Guidance Scale</label>
+          <input id="guidance_scale" name="guidance_scale" type="number" min="0" step="0.1" placeholder="7.5" />
+        </div>
+        <div class="field">
+          <label for="seed">Seed</label>
+          <input id="seed" name="seed" type="number" step="1" placeholder="1234567890" />
+        </div>
+        <div class="field">
+          <label for="enhance_prompt">Enhance Prompt</label>
+          <select id="enhance_prompt" name="enhance_prompt">
+            <option value="">(default)</option>
+            <option value="yes">yes</option>
+            <option value="no">no</option>
+          </select>
+        </div>
+      </div>
+    </details>
+
+    <div class="actions">
+      <button type="submit">Generate</button>
+    </div>
+  </form>
+</section>

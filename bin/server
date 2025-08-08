@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PATH=~/.local/share/gem/ruby/3.3.0/bin:$PATH
+export RACK_ENV=${RACK_ENV:-development}
+
+if [ -z "${MODELSLAB_API_KEY:-}" ]; then
+  echo "Warning: MODELSLAB_API_KEY is not set. The UI will run, but requests will fail."
+fi
+
+exec bundle exec rackup -p "${PORT:-4567}" -o "${HOST:-0.0.0.0}" config.ru
