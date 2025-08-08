@@ -1,8 +1,9 @@
 PATH
   remote: .
   specs:
-    modelslab-ruby (0.1.0)
+    modelslab-ruby (0.3.0)
       faraday (~> 2.0)
+      faraday-multipart (~> 1.0)
 
 GEM
   remote: https://rubygems.org/
@@ -11,8 +12,11 @@ GEM
     diff-lcs (1.5.1)
     faraday (2.0.0)
       ruby2_keywords (>= 0.0.4)
+    faraday-multipart (1.1.1)
+      multipart-post (~> 2.0)
     json (2.7.2)
     language_server-protocol (3.17.0.3)
+    multipart-post (2.4.1)
     parallel (1.26.3)
     parser (3.3.4.2)
       ast (~> 2.4.1)

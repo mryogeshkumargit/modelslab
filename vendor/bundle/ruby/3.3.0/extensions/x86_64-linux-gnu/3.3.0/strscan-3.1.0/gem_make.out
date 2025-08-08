@@ -1,0 +1,20 @@
+current directory: /workspace/vendor/bundle/ruby/3.3.0/gems/strscan-3.1.0/ext/strscan
+/usr/bin/ruby3.3 -I/usr/lib/ruby/vendor_ruby extconf.rb
+checking for onig_region_memsize() in ruby.h... yes
+checking for rb_reg_onig_match() in ruby.h... yes
+creating Makefile
+
+current directory: /workspace/vendor/bundle/ruby/3.3.0/gems/strscan-3.1.0/ext/strscan
+make DESTDIR\= sitearchdir\=./.gem.20250808-2706-aow5kc sitelibdir\=./.gem.20250808-2706-aow5kc clean
+
+current directory: /workspace/vendor/bundle/ruby/3.3.0/gems/strscan-3.1.0/ext/strscan
+make DESTDIR\= sitearchdir\=./.gem.20250808-2706-aow5kc sitelibdir\=./.gem.20250808-2706-aow5kc
+compiling strscan.c
+linking shared-object strscan.so
+
+current directory: /workspace/vendor/bundle/ruby/3.3.0/gems/strscan-3.1.0/ext/strscan
+make DESTDIR\= sitearchdir\=./.gem.20250808-2706-aow5kc sitelibdir\=./.gem.20250808-2706-aow5kc install
+/usr/bin/install -c -m 0755 strscan.so ./.gem.20250808-2706-aow5kc
+
+current directory: /workspace/vendor/bundle/ruby/3.3.0/gems/strscan-3.1.0/ext/strscan
+make DESTDIR\= sitearchdir\=./.gem.20250808-2706-aow5kc sitelibdir\=./.gem.20250808-2706-aow5kc clean
